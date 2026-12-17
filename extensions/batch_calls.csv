@@ -1,0 +1,681 @@
+size,method,fold,batch,batch_type,n,record_ids,median_s,triggers,calls,n_repeats
+1,B,0,1,full,1,Figure 3(a).xlsx|pair_3,1.105268100000103,1,1,3
+1,B,0,2,full,1,Figure 3(a).xlsx|pair_7,1.2368023999997604,0,1,3
+1,B,0,3,full,1,Figure 3(a).xlsx|pair_12,1.1936982999995962,0,1,3
+1,B,0,4,full,1,Figure 3(a).xlsx|pair_13,1.1760709000000134,0,1,3
+1,B,0,5,full,1,Figure 3(a).xlsx|pair_18,1.1067409999996016,0,1,3
+1,B,0,6,full,1,Figure 3(a).xlsx|pair_21,1.2503587999999581,0,1,3
+1,B,0,7,full,1,Figure 3(a).xlsx|pair_31,1.1508082000000286,0,1,3
+1,B,0,8,full,1,Figure 3(a).xlsx|pair_46,1.0158025000000634,1,1,3
+1,B,0,9,full,1,Figure 3(d).xlsx|pair_7,1.1231434000001173,1,1,3
+1,B,0,10,full,1,Figure 3(d).xlsx|pair_17,1.1076671999999235,1,1,3
+1,B,0,11,full,1,Figure 3(d).xlsx|pair_24,1.1429143000004842,1,1,3
+1,B,0,12,full,1,Figure 3(d).xlsx|pair_27,1.1964684000004127,1,1,3
+1,B,0,13,full,1,Figure 3(d).xlsx|pair_37,1.1516068999999334,1,1,3
+1,B,0,14,full,1,Figure 3(d).xlsx|pair_39,1.1072807999998986,1,1,3
+1,B,0,15,full,1,Figure 3(d).xlsx|pair_41,1.2013416999998299,1,1,3
+1,B,0,16,full,1,Figure 3(d).xlsx|pair_47,1.1088629000005312,1,1,3
+1,B,0,17,full,1,Figure 3(d).xlsx|pair_50,1.1778905999999552,0,1,3
+1,B,1,1,full,1,Figure 3(a).xlsx|pair_4,1.0874514999995881,0,1,3
+1,B,1,2,full,1,Figure 3(a).xlsx|pair_16,1.1260173999999097,0,1,3
+1,B,1,3,full,1,Figure 3(a).xlsx|pair_27,1.0618006000004243,0,1,3
+1,B,1,4,full,1,Figure 3(a).xlsx|pair_30,1.0566854999997304,0,1,3
+1,B,1,5,full,1,Figure 3(a).xlsx|pair_35,1.0419362000002366,1,1,3
+1,B,1,6,full,1,Figure 3(a).xlsx|pair_43,1.1177664000006189,1,1,3
+1,B,1,7,full,1,Figure 3(a).xlsx|pair_49,0.948730500000238,1,1,3
+1,B,1,8,full,1,Figure 3(a).xlsx|pair_50,0.9954433000002609,1,1,3
+1,B,1,9,full,1,Figure 3(d).xlsx|pair_1,1.0782729000002291,1,1,3
+1,B,1,10,full,1,Figure 3(d).xlsx|pair_2,1.050978400000531,1,1,3
+1,B,1,11,full,1,Figure 3(d).xlsx|pair_6,1.008259199999884,1,1,3
+1,B,1,12,full,1,Figure 3(d).xlsx|pair_13,1.0496086000002833,0,1,3
+1,B,1,13,full,1,Figure 3(d).xlsx|pair_21,0.9461794999997437,0,1,3
+1,B,1,14,full,1,Figure 3(d).xlsx|pair_23,1.017058100000213,1,1,3
+1,B,1,15,full,1,Figure 3(d).xlsx|pair_43,0.9769352000002982,0,1,3
+1,B,1,16,full,1,Figure 3(d).xlsx|pair_46,1.056539399999565,0,1,3
+1,B,2,1,full,1,Figure 3(a).xlsx|pair_2,0.9193978000002971,0,1,3
+1,B,2,2,full,1,Figure 3(a).xlsx|pair_14,0.9860736999999062,1,1,3
+1,B,2,3,full,1,Figure 3(a).xlsx|pair_15,0.9311428000000888,1,1,3
+1,B,2,4,full,1,Figure 3(a).xlsx|pair_23,0.928123599999708,1,1,3
+1,B,2,5,full,1,Figure 3(a).xlsx|pair_26,0.991462799999681,0,1,3
+1,B,2,6,full,1,Figure 3(a).xlsx|pair_28,0.9903707000003124,0,1,3
+1,B,2,7,full,1,Figure 3(a).xlsx|pair_42,1.1553463000000193,0,1,3
+1,B,2,8,full,1,Figure 3(a).xlsx|pair_44,1.1826441000002887,1,1,3
+1,B,2,9,full,1,Figure 3(d).xlsx|pair_8,0.9551648000006026,1,1,3
+1,B,2,10,full,1,Figure 3(d).xlsx|pair_9,1.0350711999999476,1,1,3
+1,B,2,11,full,1,Figure 3(d).xlsx|pair_14,0.9896410000001197,1,1,3
+1,B,2,12,full,1,Figure 3(d).xlsx|pair_18,0.9039506999997684,1,1,3
+1,B,2,13,full,1,Figure 3(d).xlsx|pair_28,0.9415017999999691,0,1,3
+1,B,2,14,full,1,Figure 3(d).xlsx|pair_29,1.02728069999921,0,1,3
+1,B,2,15,full,1,Figure 3(d).xlsx|pair_30,0.950303100000383,1,1,3
+1,B,2,16,full,1,Figure 3(d).xlsx|pair_36,1.0331842999994478,1,1,3
+1,B,3,1,full,1,Figure 3(a).xlsx|pair_9,0.9963988999988942,0,1,3
+1,B,3,2,full,1,Figure 3(a).xlsx|pair_11,1.219900600000983,0,1,3
+1,B,3,3,full,1,Figure 3(a).xlsx|pair_19,1.1088398000010784,0,1,3
+1,B,3,4,full,1,Figure 3(a).xlsx|pair_20,1.230884500000684,0,1,3
+1,B,3,5,full,1,Figure 3(a).xlsx|pair_34,1.2272030000003724,0,1,3
+1,B,3,6,full,1,Figure 3(a).xlsx|pair_38,1.2110018000003038,1,1,3
+1,B,3,7,full,1,Figure 3(a).xlsx|pair_40,1.1543045999987953,1,1,3
+1,B,3,8,full,1,Figure 3(a).xlsx|pair_47,1.18797689999883,1,1,3
+1,B,3,9,full,1,Figure 3(a).xlsx|pair_48,1.2872606000000815,0,1,3
+1,B,3,10,full,1,Figure 3(d).xlsx|pair_4,1.0629626000009011,1,1,3
+1,B,3,11,full,1,Figure 3(d).xlsx|pair_10,0.905923399999665,1,1,3
+1,B,3,12,full,1,Figure 3(d).xlsx|pair_12,1.0847780000003695,1,1,3
+1,B,3,13,full,1,Figure 3(d).xlsx|pair_15,1.0945403999994596,0,1,3
+1,B,3,14,full,1,Figure 3(d).xlsx|pair_19,1.1076694000003044,1,1,3
+1,B,3,15,full,1,Figure 3(d).xlsx|pair_32,1.1694291999992856,0,1,3
+1,B,3,16,full,1,Figure 3(d).xlsx|pair_40,1.1284230000001116,1,1,3
+1,B,3,17,full,1,Figure 3(d).xlsx|pair_45,1.1342765999997937,0,1,3
+1,B,4,1,full,1,Figure 3(a).xlsx|pair_1,1.2192639999993844,1,1,3
+1,B,4,2,full,1,Figure 3(a).xlsx|pair_6,1.1466005000002042,0,1,3
+1,B,4,3,full,1,Figure 3(a).xlsx|pair_8,1.20033660000081,0,1,3
+1,B,4,4,full,1,Figure 3(a).xlsx|pair_24,1.1023250999987795,0,1,3
+1,B,4,5,full,1,Figure 3(a).xlsx|pair_29,1.170415000000503,0,1,3
+1,B,4,6,full,1,Figure 3(a).xlsx|pair_36,1.2423158000001422,1,1,3
+1,B,4,7,full,1,Figure 3(a).xlsx|pair_37,1.126997699999265,0,1,3
+1,B,4,8,full,1,Figure 3(a).xlsx|pair_41,1.1584655000006023,0,1,3
+1,B,4,9,full,1,Figure 3(a).xlsx|pair_45,1.2008881000001566,0,1,3
+1,B,4,10,full,1,Figure 3(d).xlsx|pair_22,1.0809444999995321,0,1,3
+1,B,4,11,full,1,Figure 3(d).xlsx|pair_26,1.1882465999988199,1,1,3
+1,B,4,12,full,1,Figure 3(d).xlsx|pair_33,1.2239410000001953,0,1,3
+1,B,4,13,full,1,Figure 3(d).xlsx|pair_34,1.0740058999999746,1,1,3
+1,B,4,14,full,1,Figure 3(d).xlsx|pair_35,1.0604975999995077,0,1,3
+1,B,4,15,full,1,Figure 3(d).xlsx|pair_38,1.0441843000007793,0,1,3
+1,B,4,16,full,1,Figure 3(d).xlsx|pair_42,1.1070390000004409,0,1,3
+1,B,4,17,full,1,Figure 3(d).xlsx|pair_49,1.0353402000000642,0,1,3
+1,Bisection,0,1,full,1,Figure 3(a).xlsx|pair_3,4.717010100000152,1,4,3
+1,Bisection,0,2,full,1,Figure 3(a).xlsx|pair_7,1.1653045000002749,0,1,3
+1,Bisection,0,3,full,1,Figure 3(a).xlsx|pair_12,1.1890346000000136,0,1,3
+1,Bisection,0,4,full,1,Figure 3(a).xlsx|pair_13,1.1860458000001017,0,1,3
+1,Bisection,0,5,full,1,Figure 3(a).xlsx|pair_18,1.1441506000001027,0,1,3
+1,Bisection,0,6,full,1,Figure 3(a).xlsx|pair_21,1.225191900000027,0,1,3
+1,Bisection,0,7,full,1,Figure 3(a).xlsx|pair_31,1.207785700000386,0,1,3
+1,Bisection,0,8,full,1,Figure 3(a).xlsx|pair_46,4.8283899000007295,1,4,3
+1,Bisection,0,9,full,1,Figure 3(d).xlsx|pair_7,4.802609000000302,1,4,3
+1,Bisection,0,10,full,1,Figure 3(d).xlsx|pair_17,6.060959600000388,1,5,3
+1,Bisection,0,11,full,1,Figure 3(d).xlsx|pair_24,4.7553170999999566,1,4,3
+1,Bisection,0,12,full,1,Figure 3(d).xlsx|pair_27,4.948725000000195,1,4,3
+1,Bisection,0,13,full,1,Figure 3(d).xlsx|pair_37,5.002935000000434,1,4,3
+1,Bisection,0,14,full,1,Figure 3(d).xlsx|pair_39,6.274462299999868,1,5,3
+1,Bisection,0,15,full,1,Figure 3(d).xlsx|pair_41,6.1038285999993604,1,5,3
+1,Bisection,0,16,full,1,Figure 3(d).xlsx|pair_47,4.750180399999408,1,4,3
+1,Bisection,0,17,full,1,Figure 3(d).xlsx|pair_50,1.1190550999999687,0,1,3
+1,Bisection,1,1,full,1,Figure 3(a).xlsx|pair_4,1.0337296999996397,0,1,3
+1,Bisection,1,2,full,1,Figure 3(a).xlsx|pair_16,0.9637583999992785,0,1,3
+1,Bisection,1,3,full,1,Figure 3(a).xlsx|pair_27,0.9429896999999983,0,1,3
+1,Bisection,1,4,full,1,Figure 3(a).xlsx|pair_30,1.13140199999998,0,1,3
+1,Bisection,1,5,full,1,Figure 3(a).xlsx|pair_35,5.174550700000509,1,5,3
+1,Bisection,1,6,full,1,Figure 3(a).xlsx|pair_43,3.751326699999481,1,4,3
+1,Bisection,1,7,full,1,Figure 3(a).xlsx|pair_49,4.730027800000244,1,5,3
+1,Bisection,1,8,full,1,Figure 3(a).xlsx|pair_50,4.320195199999944,1,4,3
+1,Bisection,1,9,full,1,Figure 3(d).xlsx|pair_1,4.039482700000008,1,4,3
+1,Bisection,1,10,full,1,Figure 3(d).xlsx|pair_2,4.2379277,1,4,3
+1,Bisection,1,11,full,1,Figure 3(d).xlsx|pair_6,4.85408759999973,1,5,3
+1,Bisection,1,12,full,1,Figure 3(d).xlsx|pair_13,1.009561300000314,0,1,3
+1,Bisection,1,13,full,1,Figure 3(d).xlsx|pair_21,1.0438302000002295,0,1,3
+1,Bisection,1,14,full,1,Figure 3(d).xlsx|pair_23,3.9329311000001326,1,4,3
+1,Bisection,1,15,full,1,Figure 3(d).xlsx|pair_43,1.0537251999994623,0,1,3
+1,Bisection,1,16,full,1,Figure 3(d).xlsx|pair_46,1.0781869000002189,0,1,3
+1,Bisection,2,1,full,1,Figure 3(a).xlsx|pair_2,0.9168672000005245,0,1,3
+1,Bisection,2,2,full,1,Figure 3(a).xlsx|pair_14,4.236324499999682,1,4,3
+1,Bisection,2,3,full,1,Figure 3(a).xlsx|pair_15,5.590843799999675,1,5,3
+1,Bisection,2,4,full,1,Figure 3(a).xlsx|pair_23,4.122652400000334,1,4,3
+1,Bisection,2,5,full,1,Figure 3(a).xlsx|pair_26,0.9676907000002757,0,1,3
+1,Bisection,2,6,full,1,Figure 3(a).xlsx|pair_28,1.0909384000005957,0,1,3
+1,Bisection,2,7,full,1,Figure 3(a).xlsx|pair_42,1.0288482999994812,0,1,3
+1,Bisection,2,8,full,1,Figure 3(a).xlsx|pair_44,4.104448600000069,1,4,3
+1,Bisection,2,9,full,1,Figure 3(d).xlsx|pair_8,4.134914000000208,1,4,3
+1,Bisection,2,10,full,1,Figure 3(d).xlsx|pair_9,5.273256299999957,1,5,3
+1,Bisection,2,11,full,1,Figure 3(d).xlsx|pair_14,3.7012767000005624,1,4,3
+1,Bisection,2,12,full,1,Figure 3(d).xlsx|pair_18,4.462879499999872,1,5,3
+1,Bisection,2,13,full,1,Figure 3(d).xlsx|pair_28,1.0327063000004273,0,1,3
+1,Bisection,2,14,full,1,Figure 3(d).xlsx|pair_29,1.1393526000001657,0,1,3
+1,Bisection,2,15,full,1,Figure 3(d).xlsx|pair_30,4.866977799999404,1,5,3
+1,Bisection,2,16,full,1,Figure 3(d).xlsx|pair_36,4.160140299999512,1,4,3
+1,Bisection,3,1,full,1,Figure 3(a).xlsx|pair_9,0.9527363999986846,0,1,3
+1,Bisection,3,2,full,1,Figure 3(a).xlsx|pair_11,1.275754100000995,0,1,3
+1,Bisection,3,3,full,1,Figure 3(a).xlsx|pair_19,0.976044400000319,0,1,3
+1,Bisection,3,4,full,1,Figure 3(a).xlsx|pair_20,1.0821993999998085,0,1,3
+1,Bisection,3,5,full,1,Figure 3(a).xlsx|pair_34,0.9684703000002628,0,1,3
+1,Bisection,3,6,full,1,Figure 3(a).xlsx|pair_38,5.034163800000897,1,5,3
+1,Bisection,3,7,full,1,Figure 3(a).xlsx|pair_40,5.8657305000015185,1,5,3
+1,Bisection,3,8,full,1,Figure 3(a).xlsx|pair_47,5.675471299999117,1,5,3
+1,Bisection,3,9,full,1,Figure 3(a).xlsx|pair_48,1.1140611999999237,0,1,3
+1,Bisection,3,10,full,1,Figure 3(d).xlsx|pair_4,4.895167500000753,1,4,3
+1,Bisection,3,11,full,1,Figure 3(d).xlsx|pair_10,4.6476878999983455,1,4,3
+1,Bisection,3,12,full,1,Figure 3(d).xlsx|pair_12,4.69490290000067,1,4,3
+1,Bisection,3,13,full,1,Figure 3(d).xlsx|pair_15,1.166413900000407,0,1,3
+1,Bisection,3,14,full,1,Figure 3(d).xlsx|pair_19,4.83545839999897,1,4,3
+1,Bisection,3,15,full,1,Figure 3(d).xlsx|pair_32,1.1070479999998497,0,1,3
+1,Bisection,3,16,full,1,Figure 3(d).xlsx|pair_40,4.66660260000026,1,4,3
+1,Bisection,3,17,full,1,Figure 3(d).xlsx|pair_45,1.073463400000037,0,1,3
+1,Bisection,4,1,full,1,Figure 3(a).xlsx|pair_1,5.2942251000004035,1,5,3
+1,Bisection,4,2,full,1,Figure 3(a).xlsx|pair_6,1.1185164000016812,0,1,3
+1,Bisection,4,3,full,1,Figure 3(a).xlsx|pair_8,1.144709199999852,0,1,3
+1,Bisection,4,4,full,1,Figure 3(a).xlsx|pair_24,0.9200943000014377,0,1,3
+1,Bisection,4,5,full,1,Figure 3(a).xlsx|pair_29,0.9728334999999788,0,1,3
+1,Bisection,4,6,full,1,Figure 3(a).xlsx|pair_36,3.921447500000795,1,4,3
+1,Bisection,4,7,full,1,Figure 3(a).xlsx|pair_37,0.8728419999988546,0,1,3
+1,Bisection,4,8,full,1,Figure 3(a).xlsx|pair_41,0.9048832999997103,0,1,3
+1,Bisection,4,9,full,1,Figure 3(a).xlsx|pair_45,1.0419561999988218,0,1,3
+1,Bisection,4,10,full,1,Figure 3(d).xlsx|pair_22,1.1563846999997622,0,1,3
+1,Bisection,4,11,full,1,Figure 3(d).xlsx|pair_26,5.425943199999892,1,5,3
+1,Bisection,4,12,full,1,Figure 3(d).xlsx|pair_33,1.1195855000005395,0,1,3
+1,Bisection,4,13,full,1,Figure 3(d).xlsx|pair_34,4.530896599999323,1,4,3
+1,Bisection,4,14,full,1,Figure 3(d).xlsx|pair_35,1.2197130999993533,0,1,3
+1,Bisection,4,15,full,1,Figure 3(d).xlsx|pair_38,1.1427899000009347,0,1,3
+1,Bisection,4,16,full,1,Figure 3(d).xlsx|pair_42,1.1552757999997993,0,1,3
+1,Bisection,4,17,full,1,Figure 3(d).xlsx|pair_49,1.0983270000015182,0,1,3
+1,C,0,1,full,1,Figure 3(a).xlsx|pair_3,2.670376999999462,1,2,3
+1,C,0,2,full,1,Figure 3(a).xlsx|pair_7,2.632442200000696,0,2,3
+1,C,0,3,full,1,Figure 3(a).xlsx|pair_12,2.572278499999811,0,2,3
+1,C,0,4,full,1,Figure 3(a).xlsx|pair_13,2.7342997999994623,0,2,3
+1,C,0,5,full,1,Figure 3(a).xlsx|pair_18,2.598386699999537,0,2,3
+1,C,0,6,full,1,Figure 3(a).xlsx|pair_21,2.6577104999996664,0,2,3
+1,C,0,7,full,1,Figure 3(a).xlsx|pair_31,2.4675516999996034,0,2,3
+1,C,0,8,full,1,Figure 3(a).xlsx|pair_46,2.473168600000463,1,2,3
+1,C,0,9,full,1,Figure 3(d).xlsx|pair_7,2.5230406999999104,1,2,3
+1,C,0,10,full,1,Figure 3(d).xlsx|pair_17,2.5745443000005253,1,2,3
+1,C,0,11,full,1,Figure 3(d).xlsx|pair_24,2.6613046000002214,1,2,3
+1,C,0,12,full,1,Figure 3(d).xlsx|pair_27,2.5677097999996477,1,2,3
+1,C,0,13,full,1,Figure 3(d).xlsx|pair_37,2.5155039000001125,1,2,3
+1,C,0,14,full,1,Figure 3(d).xlsx|pair_39,2.3473273999998128,1,2,3
+1,C,0,15,full,1,Figure 3(d).xlsx|pair_41,2.57930209999995,1,2,3
+1,C,0,16,full,1,Figure 3(d).xlsx|pair_47,2.621462099999917,1,2,3
+1,C,0,17,full,1,Figure 3(d).xlsx|pair_50,2.558501200000137,0,2,3
+1,C,1,1,full,1,Figure 3(a).xlsx|pair_4,2.176764299999377,0,2,3
+1,C,1,2,full,1,Figure 3(a).xlsx|pair_16,2.1750185999999303,0,2,3
+1,C,1,3,full,1,Figure 3(a).xlsx|pair_27,2.0991099000002578,0,2,3
+1,C,1,4,full,1,Figure 3(a).xlsx|pair_30,2.275414599999749,0,2,3
+1,C,1,5,full,1,Figure 3(a).xlsx|pair_35,2.26291079999919,1,2,3
+1,C,1,6,full,1,Figure 3(a).xlsx|pair_43,2.1937182000001485,1,2,3
+1,C,1,7,full,1,Figure 3(a).xlsx|pair_49,2.163157100000717,1,2,3
+1,C,1,8,full,1,Figure 3(a).xlsx|pair_50,2.3209882999999536,1,2,3
+1,C,1,9,full,1,Figure 3(d).xlsx|pair_1,2.0920396000001347,1,2,3
+1,C,1,10,full,1,Figure 3(d).xlsx|pair_2,2.1415595999997095,1,2,3
+1,C,1,11,full,1,Figure 3(d).xlsx|pair_6,2.2335900000007314,1,2,3
+1,C,1,12,full,1,Figure 3(d).xlsx|pair_13,2.202078799999981,0,2,3
+1,C,1,13,full,1,Figure 3(d).xlsx|pair_21,2.2806681000001845,0,2,3
+1,C,1,14,full,1,Figure 3(d).xlsx|pair_23,2.100216800000453,1,2,3
+1,C,1,15,full,1,Figure 3(d).xlsx|pair_43,2.396747300000243,0,2,3
+1,C,1,16,full,1,Figure 3(d).xlsx|pair_46,2.4693379000000277,0,2,3
+1,C,2,1,full,1,Figure 3(a).xlsx|pair_2,2.361229099999946,0,2,3
+1,C,2,2,full,1,Figure 3(a).xlsx|pair_14,2.528329499999927,1,2,3
+1,C,2,3,full,1,Figure 3(a).xlsx|pair_15,2.2158506999994643,1,2,3
+1,C,2,4,full,1,Figure 3(a).xlsx|pair_23,2.4281960999996954,1,2,3
+1,C,2,5,full,1,Figure 3(a).xlsx|pair_26,2.435702400000082,0,2,3
+1,C,2,6,full,1,Figure 3(a).xlsx|pair_28,2.4017860000003566,0,2,3
+1,C,2,7,full,1,Figure 3(a).xlsx|pair_42,2.335329300000012,0,2,3
+1,C,2,8,full,1,Figure 3(a).xlsx|pair_44,2.102705700000115,1,2,3
+1,C,2,9,full,1,Figure 3(d).xlsx|pair_8,2.196866499999487,1,2,3
+1,C,2,10,full,1,Figure 3(d).xlsx|pair_9,2.16519419999986,1,2,3
+1,C,2,11,full,1,Figure 3(d).xlsx|pair_14,2.448737499999879,1,2,3
+1,C,2,12,full,1,Figure 3(d).xlsx|pair_18,2.3088121999999203,1,2,3
+1,C,2,13,full,1,Figure 3(d).xlsx|pair_28,2.079698300000018,0,2,3
+1,C,2,14,full,1,Figure 3(d).xlsx|pair_29,2.09075170000051,0,2,3
+1,C,2,15,full,1,Figure 3(d).xlsx|pair_30,2.2273385999997117,1,2,3
+1,C,2,16,full,1,Figure 3(d).xlsx|pair_36,2.0223042999996323,1,2,3
+1,C,3,1,full,1,Figure 3(a).xlsx|pair_9,2.5268156999991334,0,2,3
+1,C,3,2,full,1,Figure 3(a).xlsx|pair_11,2.3932100999991235,0,2,3
+1,C,3,3,full,1,Figure 3(a).xlsx|pair_19,2.2316401000007318,0,2,3
+1,C,3,4,full,1,Figure 3(a).xlsx|pair_20,2.379483700000492,0,2,3
+1,C,3,5,full,1,Figure 3(a).xlsx|pair_34,2.2453225999997812,0,2,3
+1,C,3,6,full,1,Figure 3(a).xlsx|pair_38,2.3639653000009275,1,2,3
+1,C,3,7,full,1,Figure 3(a).xlsx|pair_40,2.214387699999861,1,2,3
+1,C,3,8,full,1,Figure 3(a).xlsx|pair_47,2.329833800000415,1,2,3
+1,C,3,9,full,1,Figure 3(a).xlsx|pair_48,2.4814154999985476,0,2,3
+1,C,3,10,full,1,Figure 3(d).xlsx|pair_4,2.405988900000011,1,2,3
+1,C,3,11,full,1,Figure 3(d).xlsx|pair_10,2.322428800000125,1,2,3
+1,C,3,12,full,1,Figure 3(d).xlsx|pair_12,2.3357175000001007,1,2,3
+1,C,3,13,full,1,Figure 3(d).xlsx|pair_15,2.3718742999990354,0,2,3
+1,C,3,14,full,1,Figure 3(d).xlsx|pair_19,2.554118300000482,1,2,3
+1,C,3,15,full,1,Figure 3(d).xlsx|pair_32,2.2601236999998946,0,2,3
+1,C,3,16,full,1,Figure 3(d).xlsx|pair_40,2.412581399999908,1,2,3
+1,C,3,17,full,1,Figure 3(d).xlsx|pair_45,2.1579086999990977,0,2,3
+1,C,4,1,full,1,Figure 3(a).xlsx|pair_1,2.411130899999989,1,2,3
+1,C,4,2,full,1,Figure 3(a).xlsx|pair_6,2.489733200000046,0,2,3
+1,C,4,3,full,1,Figure 3(a).xlsx|pair_8,2.1258140000009007,0,2,3
+1,C,4,4,full,1,Figure 3(a).xlsx|pair_24,2.2075866000013775,0,2,3
+1,C,4,5,full,1,Figure 3(a).xlsx|pair_29,2.172862100000202,0,2,3
+1,C,4,6,full,1,Figure 3(a).xlsx|pair_36,2.305013700000927,1,2,3
+1,C,4,7,full,1,Figure 3(a).xlsx|pair_37,2.0517961000005016,0,2,3
+1,C,4,8,full,1,Figure 3(a).xlsx|pair_41,2.0677032000003237,0,2,3
+1,C,4,9,full,1,Figure 3(a).xlsx|pair_45,2.104154500000732,0,2,3
+1,C,4,10,full,1,Figure 3(d).xlsx|pair_22,2.24149049999869,0,2,3
+1,C,4,11,full,1,Figure 3(d).xlsx|pair_26,2.2691332999984297,1,2,3
+1,C,4,12,full,1,Figure 3(d).xlsx|pair_33,2.18132069999956,0,2,3
+1,C,4,13,full,1,Figure 3(d).xlsx|pair_34,2.39410449999923,1,2,3
+1,C,4,14,full,1,Figure 3(d).xlsx|pair_35,2.430416900000637,0,2,3
+1,C,4,15,full,1,Figure 3(d).xlsx|pair_38,2.1109260000012,0,2,3
+1,C,4,16,full,1,Figure 3(d).xlsx|pair_42,2.2200396999996883,0,2,3
+1,C,4,17,full,1,Figure 3(d).xlsx|pair_49,2.3278452000013203,0,2,3
+1,Exit,0,1,full,1,Figure 3(a).xlsx|pair_3,2.470118699999148,1,2,3
+1,Exit,0,2,full,1,Figure 3(a).xlsx|pair_7,1.0992830000004687,0,1,3
+1,Exit,0,3,full,1,Figure 3(a).xlsx|pair_12,1.3291067999998631,0,1,3
+1,Exit,0,4,full,1,Figure 3(a).xlsx|pair_13,1.323949900000116,0,1,3
+1,Exit,0,5,full,1,Figure 3(a).xlsx|pair_18,1.1849405000002662,0,1,3
+1,Exit,0,6,full,1,Figure 3(a).xlsx|pair_21,1.3329815999995844,0,1,3
+1,Exit,0,7,full,1,Figure 3(a).xlsx|pair_31,1.2012308000003031,0,1,3
+1,Exit,0,8,full,1,Figure 3(a).xlsx|pair_46,2.5138882999999623,1,2,3
+1,Exit,0,9,full,1,Figure 3(d).xlsx|pair_7,2.4717146000002685,1,2,3
+1,Exit,0,10,full,1,Figure 3(d).xlsx|pair_17,2.613763800000015,1,2,3
+1,Exit,0,11,full,1,Figure 3(d).xlsx|pair_24,2.441806599999836,1,2,3
+1,Exit,0,12,full,1,Figure 3(d).xlsx|pair_27,2.4166291999999885,1,2,3
+1,Exit,0,13,full,1,Figure 3(d).xlsx|pair_37,2.4552106000001004,1,2,3
+1,Exit,0,14,full,1,Figure 3(d).xlsx|pair_39,2.543044299999565,1,2,3
+1,Exit,0,15,full,1,Figure 3(d).xlsx|pair_41,2.444426800000656,1,2,3
+1,Exit,0,16,full,1,Figure 3(d).xlsx|pair_47,2.4627505999997084,1,2,3
+1,Exit,0,17,full,1,Figure 3(d).xlsx|pair_50,1.1059470999998666,0,1,3
+1,Exit,1,1,full,1,Figure 3(a).xlsx|pair_4,1.0961238999998386,0,1,3
+1,Exit,1,2,full,1,Figure 3(a).xlsx|pair_16,0.9775122999999439,0,1,3
+1,Exit,1,3,full,1,Figure 3(a).xlsx|pair_27,1.0613528000003498,0,1,3
+1,Exit,1,4,full,1,Figure 3(a).xlsx|pair_30,1.0717885000003662,0,1,3
+1,Exit,1,5,full,1,Figure 3(a).xlsx|pair_35,2.0780009999998583,1,2,3
+1,Exit,1,6,full,1,Figure 3(a).xlsx|pair_43,1.934718299999986,1,2,3
+1,Exit,1,7,full,1,Figure 3(a).xlsx|pair_49,2.076237399999627,1,2,3
+1,Exit,1,8,full,1,Figure 3(a).xlsx|pair_50,2.017035799999576,1,2,3
+1,Exit,1,9,full,1,Figure 3(d).xlsx|pair_1,1.903690799999822,1,2,3
+1,Exit,1,10,full,1,Figure 3(d).xlsx|pair_2,2.0354895999998917,1,2,3
+1,Exit,1,11,full,1,Figure 3(d).xlsx|pair_6,2.1415084999998726,1,2,3
+1,Exit,1,12,full,1,Figure 3(d).xlsx|pair_13,1.046897799999897,0,1,3
+1,Exit,1,13,full,1,Figure 3(d).xlsx|pair_21,1.0172080999991522,0,1,3
+1,Exit,1,14,full,1,Figure 3(d).xlsx|pair_23,2.163006900000255,1,2,3
+1,Exit,1,15,full,1,Figure 3(d).xlsx|pair_43,1.1243101000000024,0,1,3
+1,Exit,1,16,full,1,Figure 3(d).xlsx|pair_46,1.0685247000001254,0,1,3
+1,Exit,2,1,full,1,Figure 3(a).xlsx|pair_2,0.8891112999999677,0,1,3
+1,Exit,2,2,full,1,Figure 3(a).xlsx|pair_14,1.8576130999999805,1,2,3
+1,Exit,2,3,full,1,Figure 3(a).xlsx|pair_15,2.0287304000003132,1,2,3
+1,Exit,2,4,full,1,Figure 3(a).xlsx|pair_23,1.9296048000005612,1,2,3
+1,Exit,2,5,full,1,Figure 3(a).xlsx|pair_26,1.014110800000708,0,1,3
+1,Exit,2,6,full,1,Figure 3(a).xlsx|pair_28,0.961319199999707,0,1,3
+1,Exit,2,7,full,1,Figure 3(a).xlsx|pair_42,1.1425745999995343,0,1,3
+1,Exit,2,8,full,1,Figure 3(a).xlsx|pair_44,2.087367600000107,1,2,3
+1,Exit,2,9,full,1,Figure 3(d).xlsx|pair_8,2.11099060000015,1,2,3
+1,Exit,2,10,full,1,Figure 3(d).xlsx|pair_9,2.450366400000348,1,2,3
+1,Exit,2,11,full,1,Figure 3(d).xlsx|pair_14,1.9489101999997729,1,2,3
+1,Exit,2,12,full,1,Figure 3(d).xlsx|pair_18,1.8766411999995398,1,2,3
+1,Exit,2,13,full,1,Figure 3(d).xlsx|pair_28,0.9098207000006369,0,1,3
+1,Exit,2,14,full,1,Figure 3(d).xlsx|pair_29,1.0361547000002247,0,1,3
+1,Exit,2,15,full,1,Figure 3(d).xlsx|pair_30,2.120768099999623,1,2,3
+1,Exit,2,16,full,1,Figure 3(d).xlsx|pair_36,2.1075094000007084,1,2,3
+1,Exit,3,1,full,1,Figure 3(a).xlsx|pair_9,1.1149609000003693,0,1,3
+1,Exit,3,2,full,1,Figure 3(a).xlsx|pair_11,1.1758754999991652,0,1,3
+1,Exit,3,3,full,1,Figure 3(a).xlsx|pair_19,1.1153118000001996,0,1,3
+1,Exit,3,4,full,1,Figure 3(a).xlsx|pair_20,0.9819637000000512,0,1,3
+1,Exit,3,5,full,1,Figure 3(a).xlsx|pair_34,0.9946779999991122,0,1,3
+1,Exit,3,6,full,1,Figure 3(a).xlsx|pair_38,1.9529039999997622,1,2,3
+1,Exit,3,7,full,1,Figure 3(a).xlsx|pair_40,1.982877100001133,1,2,3
+1,Exit,3,8,full,1,Figure 3(a).xlsx|pair_47,2.184196399999564,1,2,3
+1,Exit,3,9,full,1,Figure 3(a).xlsx|pair_48,1.1663378999983252,0,1,3
+1,Exit,3,10,full,1,Figure 3(d).xlsx|pair_4,2.073923100000684,1,2,3
+1,Exit,3,11,full,1,Figure 3(d).xlsx|pair_10,1.9262925000002724,1,2,3
+1,Exit,3,12,full,1,Figure 3(d).xlsx|pair_12,2.038948999999775,1,2,3
+1,Exit,3,13,full,1,Figure 3(d).xlsx|pair_15,0.9843141000001197,0,1,3
+1,Exit,3,14,full,1,Figure 3(d).xlsx|pair_19,2.366700000000492,1,2,3
+1,Exit,3,15,full,1,Figure 3(d).xlsx|pair_32,1.1855319999995118,0,1,3
+1,Exit,3,16,full,1,Figure 3(d).xlsx|pair_40,2.1230673999998544,1,2,3
+1,Exit,3,17,full,1,Figure 3(d).xlsx|pair_45,1.1538571000000957,0,1,3
+1,Exit,4,1,full,1,Figure 3(a).xlsx|pair_1,2.3801151999996364,1,2,3
+1,Exit,4,2,full,1,Figure 3(a).xlsx|pair_6,0.9785042000003159,0,1,3
+1,Exit,4,3,full,1,Figure 3(a).xlsx|pair_8,1.0026567999993858,0,1,3
+1,Exit,4,4,full,1,Figure 3(a).xlsx|pair_24,0.9242706000004546,0,1,3
+1,Exit,4,5,full,1,Figure 3(a).xlsx|pair_29,0.9477870999999141,0,1,3
+1,Exit,4,6,full,1,Figure 3(a).xlsx|pair_36,2.0943508000000293,1,2,3
+1,Exit,4,7,full,1,Figure 3(a).xlsx|pair_37,0.9783122000008007,0,1,3
+1,Exit,4,8,full,1,Figure 3(a).xlsx|pair_41,0.9438186999996105,0,1,3
+1,Exit,4,9,full,1,Figure 3(a).xlsx|pair_45,0.9486296000013681,0,1,3
+1,Exit,4,10,full,1,Figure 3(d).xlsx|pair_22,0.9968339000006381,0,1,3
+1,Exit,4,11,full,1,Figure 3(d).xlsx|pair_26,2.2891270000000077,1,2,3
+1,Exit,4,12,full,1,Figure 3(d).xlsx|pair_33,1.0448291000011523,0,1,3
+1,Exit,4,13,full,1,Figure 3(d).xlsx|pair_34,2.309139099999811,1,2,3
+1,Exit,4,14,full,1,Figure 3(d).xlsx|pair_35,0.9356471999999485,0,1,3
+1,Exit,4,15,full,1,Figure 3(d).xlsx|pair_38,1.1998631000005844,0,1,3
+1,Exit,4,16,full,1,Figure 3(d).xlsx|pair_42,1.133476499999233,0,1,3
+1,Exit,4,17,full,1,Figure 3(d).xlsx|pair_49,0.9144065999989834,0,1,3
+2,B,0,1,full,2,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7,1.2108229999994364,1,1,3
+2,B,0,2,full,2,Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,1.1274277000002257,0,1,3
+2,B,0,3,full,2,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21,1.1829066999998759,0,1,3
+2,B,0,4,full,2,Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,1.1753397000002224,1,1,3
+2,B,0,5,full,2,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17,1.1631233000007342,2,1,3
+2,B,0,6,full,2,Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,1.1751506000000518,2,1,3
+2,B,0,7,full,2,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39,0.9799558999993678,2,1,3
+2,B,0,8,full,2,Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,1.1078606000000946,2,1,3
+2,B,0,9,tail,1,Figure 3(d).xlsx|pair_50,0.9868116999996346,0,1,3
+2,B,1,1,full,2,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16,1.0969987000007677,0,1,3
+2,B,1,2,full,2,Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,1.1240723000000798,0,1,3
+2,B,1,3,full,2,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43,1.1828645999994478,2,1,3
+2,B,1,4,full,2,Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,1.0216209000000163,2,1,3
+2,B,1,5,full,2,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2,0.998176500000227,2,1,3
+2,B,1,6,full,2,Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,1.1081318999995347,1,1,3
+2,B,1,7,full,2,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23,1.0072428000003129,1,1,3
+2,B,1,8,full,2,Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,1.1479754000001776,0,1,3
+2,B,2,1,full,2,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14,1.0218252999984543,1,1,3
+2,B,2,2,full,2,Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,1.1527533999997104,2,1,3
+2,B,2,3,full,2,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28,1.1792958000005456,0,1,3
+2,B,2,4,full,2,Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,1.0078207999995357,1,1,3
+2,B,2,5,full,2,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9,1.12453590000041,2,1,3
+2,B,2,6,full,2,Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,1.1200447000001077,2,1,3
+2,B,2,7,full,2,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29,1.004192100000182,0,1,3
+2,B,2,8,full,2,Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,1.0041960999997173,2,1,3
+2,B,3,1,full,2,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11,1.0490817999998399,0,1,3
+2,B,3,2,full,2,Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,1.1630119000001287,0,1,3
+2,B,3,3,full,2,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38,1.0755459000010887,1,1,3
+2,B,3,4,full,2,Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,0.9256989999994403,2,1,3
+2,B,3,5,full,2,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4,1.0264432999993005,1,1,3
+2,B,3,6,full,2,Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,1.0495792999990954,2,1,3
+2,B,3,7,full,2,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19,1.0639671000008093,1,1,3
+2,B,3,8,full,2,Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,1.0551022999989073,1,1,3
+2,B,3,9,tail,1,Figure 3(d).xlsx|pair_45,1.1621742000006634,0,1,3
+2,B,4,1,full,2,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6,1.0943217999993067,1,1,3
+2,B,4,2,full,2,Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,1.177194599998984,0,1,3
+2,B,4,3,full,2,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36,1.205452800000785,1,1,3
+2,B,4,4,full,2,Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,1.1624919999994745,0,1,3
+2,B,4,5,full,2,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22,1.025881899999149,0,1,3
+2,B,4,6,full,2,Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,1.133423400000538,1,1,3
+2,B,4,7,full,2,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35,1.0829925000016374,1,1,3
+2,B,4,8,full,2,Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,1.081341799999791,0,1,3
+2,B,4,9,tail,1,Figure 3(d).xlsx|pair_49,1.1143451999996614,0,1,3
+2,Bisection,0,1,full,2,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7,5.00223780000033,1,4,3
+2,Bisection,0,2,full,2,Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,1.3457264999997278,0,1,3
+2,Bisection,0,3,full,2,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21,1.2201029999996535,0,1,3
+2,Bisection,0,4,full,2,Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,4.694595500000105,1,4,3
+2,Bisection,0,5,full,2,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17,6.460639099999753,2,5,3
+2,Bisection,0,6,full,2,Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,4.843029199999364,2,4,3
+2,Bisection,0,7,full,2,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39,6.127596600000288,2,5,3
+2,Bisection,0,8,full,2,Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,6.0364167999996425,2,5,3
+2,Bisection,0,9,tail,1,Figure 3(d).xlsx|pair_50,1.048331899999539,0,1,3
+2,Bisection,1,1,full,2,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16,1.0706215999998676,0,1,3
+2,Bisection,1,2,full,2,Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,1.0635635999997248,0,1,3
+2,Bisection,1,3,full,2,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43,5.417754799999784,2,5,3
+2,Bisection,1,4,full,2,Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,4.896466999999575,2,5,3
+2,Bisection,1,5,full,2,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2,4.167886199999884,2,4,3
+2,Bisection,1,6,full,2,Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,5.034760200000164,1,5,3
+2,Bisection,1,7,full,2,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23,4.332453899999564,1,4,3
+2,Bisection,1,8,full,2,Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,1.0234403000004022,0,1,3
+2,Bisection,2,1,full,2,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14,4.402545599999939,1,4,3
+2,Bisection,2,2,full,2,Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,5.7026707000004535,2,5,3
+2,Bisection,2,3,full,2,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28,1.1640043999996124,0,1,3
+2,Bisection,2,4,full,2,Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,3.882994999999937,1,4,3
+2,Bisection,2,5,full,2,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9,5.9988815999995495,2,5,3
+2,Bisection,2,6,full,2,Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,5.288924600000428,2,5,3
+2,Bisection,2,7,full,2,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29,0.9928836999997657,0,1,3
+2,Bisection,2,8,full,2,Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,4.797280400000091,2,5,3
+2,Bisection,3,1,full,2,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11,1.1702609000003577,0,1,3
+2,Bisection,3,2,full,2,Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,1.0895295000009355,0,1,3
+2,Bisection,3,3,full,2,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38,5.254791399998794,1,5,3
+2,Bisection,3,4,full,2,Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,5.721386100000018,2,5,3
+2,Bisection,3,5,full,2,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4,4.502604400000564,1,4,3
+2,Bisection,3,6,full,2,Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,4.722650700001395,2,4,3
+2,Bisection,3,7,full,2,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19,4.689039799999591,1,4,3
+2,Bisection,3,8,full,2,Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,4.67545439999958,1,4,3
+2,Bisection,3,9,tail,1,Figure 3(d).xlsx|pair_45,1.1997740999995585,0,1,3
+2,Bisection,4,1,full,2,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6,4.763105699999869,1,5,3
+2,Bisection,4,2,full,2,Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,0.934046500000477,0,1,3
+2,Bisection,4,3,full,2,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36,4.101530699999785,1,4,3
+2,Bisection,4,4,full,2,Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,1.0095486999998684,0,1,3
+2,Bisection,4,5,full,2,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22,1.0416871999987052,0,1,3
+2,Bisection,4,6,full,2,Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,5.549968100000115,1,5,3
+2,Bisection,4,7,full,2,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35,4.510034500000984,1,4,3
+2,Bisection,4,8,full,2,Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,1.0505816000004415,0,1,3
+2,Bisection,4,9,tail,1,Figure 3(d).xlsx|pair_49,1.0025346000002173,0,1,3
+2,C,0,1,full,2,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7,3.7577845000005254,1,3,3
+2,C,0,2,full,2,Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,3.652924400000302,0,3,3
+2,C,0,3,full,2,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21,3.3606972999996287,0,3,3
+2,C,0,4,full,2,Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,3.861978199999612,1,3,3
+2,C,0,5,full,2,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17,3.7390838999999687,2,3,3
+2,C,0,6,full,2,Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,3.996353200000158,2,3,3
+2,C,0,7,full,2,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39,4.004771799999617,2,3,3
+2,C,0,8,full,2,Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,3.8413654999994833,2,3,3
+2,C,0,9,tail,1,Figure 3(d).xlsx|pair_50,2.657389300000432,0,2,3
+2,C,1,1,full,2,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16,3.6193309999998746,0,3,3
+2,C,1,2,full,2,Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,3.634374999999636,0,3,3
+2,C,1,3,full,2,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43,3.539459500000703,2,3,3
+2,C,1,4,full,2,Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,3.812647200000356,2,3,3
+2,C,1,5,full,2,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2,3.5992059999998673,2,3,3
+2,C,1,6,full,2,Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,3.3845745999997234,1,3,3
+2,C,1,7,full,2,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23,3.550182599999971,1,3,3
+2,C,1,8,full,2,Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,3.5554196000002776,0,3,3
+2,C,2,1,full,2,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14,3.2240915000002133,1,3,3
+2,C,2,2,full,2,Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,3.210488200000327,2,3,3
+2,C,2,3,full,2,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28,3.4491531000003306,0,3,3
+2,C,2,4,full,2,Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,3.1351945999995223,1,3,3
+2,C,2,5,full,2,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9,3.5175067999998646,2,3,3
+2,C,2,6,full,2,Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,3.7968019999998432,2,3,3
+2,C,2,7,full,2,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29,4.049432199999501,0,3,3
+2,C,2,8,full,2,Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,3.2437532000003557,2,3,3
+2,C,3,1,full,2,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11,4.105510699999286,0,3,3
+2,C,3,2,full,2,Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,3.9747742999988986,0,3,3
+2,C,3,3,full,2,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38,3.8097612999990815,1,3,3
+2,C,3,4,full,2,Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,3.868753000000652,2,3,3
+2,C,3,5,full,2,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4,3.5423006000000896,1,3,3
+2,C,3,6,full,2,Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,3.6515518999985943,2,3,3
+2,C,3,7,full,2,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19,3.5932477000005747,1,3,3
+2,C,3,8,full,2,Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,3.841844900000069,1,3,3
+2,C,3,9,tail,1,Figure 3(d).xlsx|pair_45,2.3636912000001757,0,2,3
+2,C,4,1,full,2,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6,3.8257742000005237,1,3,3
+2,C,4,2,full,2,Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,3.832157400000142,0,3,3
+2,C,4,3,full,2,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36,3.730284600000232,1,3,3
+2,C,4,4,full,2,Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,3.8126541000001453,0,3,3
+2,C,4,5,full,2,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22,3.5854952999998204,0,3,3
+2,C,4,6,full,2,Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,3.7866363000011916,1,3,3
+2,C,4,7,full,2,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35,3.7527458000004117,1,3,3
+2,C,4,8,full,2,Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,3.6187171999990824,0,3,3
+2,C,4,9,tail,1,Figure 3(d).xlsx|pair_49,2.429629500000374,0,2,3
+2,Exit,0,1,full,2,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7,2.402538600000298,1,2,3
+2,Exit,0,2,full,2,Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,1.2131371999994371,0,1,3
+2,Exit,0,3,full,2,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21,1.1161191999999573,0,1,3
+2,Exit,0,4,full,2,Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,2.219223599999168,1,2,3
+2,Exit,0,5,full,2,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17,2.0860272999998415,2,2,3
+2,Exit,0,6,full,2,Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,2.0667759999996633,2,2,3
+2,Exit,0,7,full,2,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39,1.8729763999999705,2,2,3
+2,Exit,0,8,full,2,Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,1.9987201000003552,2,2,3
+2,Exit,0,9,tail,1,Figure 3(d).xlsx|pair_50,0.9560636000005616,0,1,3
+2,Exit,1,1,full,2,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16,0.9982754000002387,0,1,3
+2,Exit,1,2,full,2,Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,0.9950603000006595,0,1,3
+2,Exit,1,3,full,2,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43,2.1274561999998696,2,2,3
+2,Exit,1,4,full,2,Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,2.2266884000000573,2,2,3
+2,Exit,1,5,full,2,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2,2.134905300000355,2,2,3
+2,Exit,1,6,full,2,Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,1.9675520999999208,1,2,3
+2,Exit,1,7,full,2,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23,2.2864479999998366,1,2,3
+2,Exit,1,8,full,2,Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,1.1237055999999939,0,1,3
+2,Exit,2,1,full,2,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14,2.1600804999998218,1,2,3
+2,Exit,2,2,full,2,Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,2.3321953000004214,2,2,3
+2,Exit,2,3,full,2,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28,1.100495900000169,0,1,3
+2,Exit,2,4,full,2,Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,2.1901851000002353,1,2,3
+2,Exit,2,5,full,2,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9,2.3149900999997044,2,2,3
+2,Exit,2,6,full,2,Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,2.2751329000002443,2,2,3
+2,Exit,2,7,full,2,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29,1.1294557999999597,0,1,3
+2,Exit,2,8,full,2,Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,2.178668600000492,2,2,3
+2,Exit,3,1,full,2,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11,0.9755077999998321,0,1,3
+2,Exit,3,2,full,2,Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,1.0017200999991474,0,1,3
+2,Exit,3,3,full,2,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38,2.063916600000084,1,2,3
+2,Exit,3,4,full,2,Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,1.8922857999987173,2,2,3
+2,Exit,3,5,full,2,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4,2.03104809999968,1,2,3
+2,Exit,3,6,full,2,Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,2.214981200000693,2,2,3
+2,Exit,3,7,full,2,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19,2.2027584000006755,1,2,3
+2,Exit,3,8,full,2,Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,1.9393543999995018,1,2,3
+2,Exit,3,9,tail,1,Figure 3(d).xlsx|pair_45,0.9801299999999173,0,1,3
+2,Exit,4,1,full,2,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6,2.1317625000010594,1,2,3
+2,Exit,4,2,full,2,Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,1.1089625999993586,0,1,3
+2,Exit,4,3,full,2,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36,2.1413007999999536,1,2,3
+2,Exit,4,4,full,2,Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,0.9872170999988157,0,1,3
+2,Exit,4,5,full,2,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22,0.9729036000007909,0,1,3
+2,Exit,4,6,full,2,Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,1.9073893999993743,1,2,3
+2,Exit,4,7,full,2,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35,1.9701291999990644,1,2,3
+2,Exit,4,8,full,2,Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,1.0124384999999165,0,1,3
+2,Exit,4,9,tail,1,Figure 3(d).xlsx|pair_49,1.0146691000009014,0,1,3
+4,B,0,1,full,4,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,1.1764615000001868,1,1,3
+4,B,0,2,full,4,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,1.1227401999994981,1,1,3
+4,B,0,3,full,4,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,1.0279611000005389,4,1,3
+4,B,0,4,full,4,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,1.163635200000499,4,1,3
+4,B,0,5,tail,1,Figure 3(d).xlsx|pair_50,1.144783599999755,0,1,3
+4,B,1,1,full,4,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,1.1929648000004818,0,1,3
+4,B,1,2,full,4,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,1.1215489999995043,4,1,3
+4,B,1,3,full,4,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,1.1010175999999774,3,1,3
+4,B,1,4,full,4,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,1.0976473000000624,1,1,3
+4,B,2,1,full,4,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,1.1558929000002536,3,1,3
+4,B,2,2,full,4,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,1.168714700000237,1,1,3
+4,B,2,3,full,4,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,1.1193333000001076,4,1,3
+4,B,2,4,full,4,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,1.238506900000175,2,1,3
+4,B,3,1,full,4,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,0.9834658999989188,0,1,3
+4,B,3,2,full,4,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,1.0498719000006531,3,1,3
+4,B,3,3,full,4,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,1.0654257999995025,3,1,3
+4,B,3,4,full,4,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,1.0391905000014958,2,1,3
+4,B,3,5,tail,1,Figure 3(d).xlsx|pair_45,0.9546683000007761,0,1,3
+4,B,4,1,full,4,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,1.0028013000010105,1,1,3
+4,B,4,2,full,4,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,0.9571598999991693,1,1,3
+4,B,4,3,full,4,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,1.1029491999997845,1,1,3
+4,B,4,4,full,4,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,1.0547050999994099,1,1,3
+4,B,4,5,tail,1,Figure 3(d).xlsx|pair_49,0.9177920999991329,0,1,3
+4,Bisection,0,1,full,4,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,4.6719843000000765,1,4,3
+4,Bisection,0,2,full,4,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,4.587808100000075,1,4,3
+4,Bisection,0,3,full,4,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,5.389523099999678,4,5,3
+4,Bisection,0,4,full,4,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,5.542604600000232,4,5,3
+4,Bisection,0,5,tail,1,Figure 3(d).xlsx|pair_50,1.0694413000001077,0,1,3
+4,Bisection,1,1,full,4,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,1.0156655999999202,0,1,3
+4,Bisection,1,2,full,4,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,5.123649000000114,4,5,3
+4,Bisection,1,3,full,4,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,4.907539499999984,3,5,3
+4,Bisection,1,4,full,4,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,4.105651299999408,1,4,3
+4,Bisection,2,1,full,4,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,4.774856600000021,3,5,3
+4,Bisection,2,2,full,4,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,3.826604600000792,1,4,3
+4,Bisection,2,3,full,4,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,4.683503200000814,4,5,3
+4,Bisection,2,4,full,4,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,5.093423000000257,2,5,3
+4,Bisection,3,1,full,4,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,1.199528500001179,0,1,3
+4,Bisection,3,2,full,4,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,5.785590200001025,3,5,3
+4,Bisection,3,3,full,4,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,4.289037499998813,3,4,3
+4,Bisection,3,4,full,4,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,4.676898600000641,2,4,3
+4,Bisection,3,5,tail,1,Figure 3(d).xlsx|pair_45,1.186571100000947,0,1,3
+4,Bisection,4,1,full,4,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,5.130019299998821,1,5,3
+4,Bisection,4,2,full,4,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,3.6156767000011314,1,4,3
+4,Bisection,4,3,full,4,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,5.2959546000001865,1,5,3
+4,Bisection,4,4,full,4,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,4.070524199998545,1,4,3
+4,Bisection,4,5,tail,1,Figure 3(d).xlsx|pair_49,1.1718484000011813,0,1,3
+4,C,0,1,full,4,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,6.320077100000162,1,5,3
+4,C,0,2,full,4,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,6.38481419999971,1,5,3
+4,C,0,3,full,4,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,6.5729191000000355,4,5,3
+4,C,0,4,full,4,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,5.80834219999997,4,5,3
+4,C,0,5,tail,1,Figure 3(d).xlsx|pair_50,2.340511799999149,0,2,3
+4,C,1,1,full,4,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,6.136719400000402,0,5,3
+4,C,1,2,full,4,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,5.925462199999856,4,5,3
+4,C,1,3,full,4,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,6.566805899999963,3,5,3
+4,C,1,4,full,4,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,6.255997199999911,1,5,3
+4,C,2,1,full,4,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,5.94956269999966,3,5,3
+4,C,2,2,full,4,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,6.406259200000022,1,5,3
+4,C,2,3,full,4,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,5.834095799999886,4,5,3
+4,C,2,4,full,4,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,6.202915600000779,2,5,3
+4,C,3,1,full,4,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,6.746369100001175,0,5,3
+4,C,3,2,full,4,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,5.955625800001144,3,5,3
+4,C,3,3,full,4,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,5.751046699999279,3,5,3
+4,C,3,4,full,4,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,5.990497599999799,2,5,3
+4,C,3,5,tail,1,Figure 3(d).xlsx|pair_45,2.0973398000005545,0,2,3
+4,C,4,1,full,4,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,5.8385051999994175,1,5,3
+4,C,4,2,full,4,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,5.81501610000123,1,5,3
+4,C,4,3,full,4,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,5.401037300000098,1,5,3
+4,C,4,4,full,4,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,5.719085000000632,1,5,3
+4,C,4,5,tail,1,Figure 3(d).xlsx|pair_49,2.086421199999677,0,2,3
+4,Exit,0,1,full,4,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13,2.5080340999993496,1,2,3
+4,Exit,0,2,full,4,Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,2.4090390999999727,1,2,3
+4,Exit,0,3,full,4,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27,2.1613532999999734,4,2,3
+4,Exit,0,4,full,4,Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,2.2905519999994794,4,2,3
+4,Exit,0,5,tail,1,Figure 3(d).xlsx|pair_50,1.054487600000357,0,1,3
+4,Exit,1,1,full,4,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30,1.1242521000003762,0,1,3
+4,Exit,1,2,full,4,Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,2.0658544999996593,4,2,3
+4,Exit,1,3,full,4,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13,1.969031300000097,3,2,3
+4,Exit,1,4,full,4,Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,1.9416508000003887,1,2,3
+4,Exit,2,1,full,4,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23,1.9228864999995494,3,2,3
+4,Exit,2,2,full,4,Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,2.1235059999999066,1,2,3
+4,Exit,2,3,full,4,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18,1.9833220000000438,4,2,3
+4,Exit,2,4,full,4,Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,2.165208700000221,2,2,3
+4,Exit,3,1,full,4,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20,1.0822835999988456,0,1,3
+4,Exit,3,2,full,4,Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,1.9738417999997182,3,2,3
+4,Exit,3,3,full,4,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12,2.025112299999819,3,2,3
+4,Exit,3,4,full,4,Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,2.114770399999543,2,2,3
+4,Exit,3,5,tail,1,Figure 3(d).xlsx|pair_45,0.9183594000005542,0,1,3
+4,Exit,4,1,full,4,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24,1.976080300000831,1,2,3
+4,Exit,4,2,full,4,Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,1.84003119999943,1,2,3
+4,Exit,4,3,full,4,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33,2.272240899999815,1,2,3
+4,Exit,4,4,full,4,Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,1.9795069000010699,1,2,3
+4,Exit,4,5,tail,1,Figure 3(d).xlsx|pair_49,1.2783658999996987,0,1,3
+8,B,0,1,full,8,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,1.3208426999999574,2,1,3
+8,B,0,2,full,8,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,1.3343147000005047,8,1,3
+8,B,0,3,tail,1,Figure 3(d).xlsx|pair_50,1.1779542000003858,0,1,3
+8,B,1,1,full,8,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,1.1798036999998658,4,1,3
+8,B,1,2,full,8,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,1.204642700000477,4,1,3
+8,B,2,1,full,8,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,1.0886014999996405,4,1,3
+8,B,2,2,full,8,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,1.1531184999994366,6,1,3
+8,B,3,1,full,8,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,1.1800014000000374,3,1,3
+8,B,3,2,full,8,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,1.082496799999717,5,1,3
+8,B,3,3,tail,1,Figure 3(d).xlsx|pair_45,0.8723452999984147,0,1,3
+8,B,4,1,full,8,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,1.247749299998759,2,1,3
+8,B,4,2,full,8,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,1.3166679000005388,2,1,3
+8,B,4,3,tail,1,Figure 3(d).xlsx|pair_49,1.0604462000010244,0,1,3
+8,Bisection,0,1,full,8,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,4.789584699999978,2,4,3
+8,Bisection,0,2,full,8,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,6.065519900000254,8,5,3
+8,Bisection,0,3,tail,1,Figure 3(d).xlsx|pair_50,1.2761119999995572,0,1,3
+8,Bisection,1,1,full,8,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,5.636543799999345,4,5,3
+8,Bisection,1,2,full,8,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,5.709606800000074,4,5,3
+8,Bisection,2,1,full,8,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,5.048658900000191,4,5,3
+8,Bisection,2,2,full,8,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,5.141767499999332,6,5,3
+8,Bisection,3,1,full,8,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,5.199000999999043,3,5,3
+8,Bisection,3,2,full,8,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,4.85485510000035,5,4,3
+8,Bisection,3,3,tail,1,Figure 3(d).xlsx|pair_45,1.1333137999990868,0,1,3
+8,Bisection,4,1,full,8,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,5.448087699998723,2,5,3
+8,Bisection,4,2,full,8,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,5.715436399999817,2,5,3
+8,Bisection,4,3,tail,1,Figure 3(d).xlsx|pair_49,1.040401500000371,0,1,3
+8,C,0,1,full,8,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,13.21103200000016,2,10,3
+8,C,0,2,full,8,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,13.122466400000121,8,10,3
+8,C,0,3,tail,1,Figure 3(d).xlsx|pair_50,2.4702386999997543,0,2,3
+8,C,1,1,full,8,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,11.785329999999703,4,10,3
+8,C,1,2,full,8,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,11.915640400000484,4,10,3
+8,C,2,1,full,8,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,11.217859500000486,4,10,3
+8,C,2,2,full,8,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,11.218815600000198,6,10,3
+8,C,3,1,full,8,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,12.666032799999812,3,10,3
+8,C,3,2,full,8,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,12.631762100001652,5,10,3
+8,C,3,3,tail,1,Figure 3(d).xlsx|pair_45,2.4499885000004724,0,2,3
+8,C,4,1,full,8,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,12.25065149999864,2,10,3
+8,C,4,2,full,8,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,12.761631400000624,2,10,3
+8,C,4,3,tail,1,Figure 3(d).xlsx|pair_49,2.3736455000016576,0,2,3
+8,Exit,0,1,full,8,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46,2.72787419999986,2,2,3
+8,Exit,0,2,full,8,Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,2.606927999999243,8,2,3
+8,Exit,0,3,tail,1,Figure 3(d).xlsx|pair_50,1.1439187999994829,0,1,3
+8,Exit,1,1,full,8,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50,2.232786799999303,4,2,3
+8,Exit,1,2,full,8,Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,2.413954000000558,4,2,3
+8,Exit,2,1,full,8,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44,2.000331300000653,4,2,3
+8,Exit,2,2,full,8,Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,2.44267039999977,6,2,3
+8,Exit,3,1,full,8,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47,2.186596199999258,3,2,3
+8,Exit,3,2,full,8,Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,2.138229299998784,5,2,3
+8,Exit,3,3,tail,1,Figure 3(d).xlsx|pair_45,1.0421946000005846,0,1,3
+8,Exit,4,1,full,8,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41,2.3605559000006906,2,2,3
+8,Exit,4,2,full,8,Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,2.4228574999997363,2,2,3
+8,Exit,4,3,tail,1,Figure 3(d).xlsx|pair_49,1.0355390999993688,0,1,3
+16,B,0,1,full,16,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46|Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,2.7907595999995465,10,2,3
+16,B,0,2,tail,1,Figure 3(d).xlsx|pair_50,1.1747212999998737,0,1,3
+16,B,1,1,full,16,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50|Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,2.454161500000737,8,2,3
+16,B,2,1,full,16,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44|Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,2.3579257999999754,10,2,3
+16,B,3,1,full,16,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47|Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,2.614141699999891,8,2,3
+16,B,3,2,tail,1,Figure 3(d).xlsx|pair_45,1.139661100000012,0,1,3
+16,B,4,1,full,16,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41|Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,2.170509999999922,4,2,3
+16,B,4,2,tail,1,Figure 3(d).xlsx|pair_49,0.8766305999997712,0,1,3
+16,Bisection,0,1,full,16,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46|Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,7.450377199999821,10,6,3
+16,Bisection,0,2,tail,1,Figure 3(d).xlsx|pair_50,1.1217652999994243,0,1,3
+16,Bisection,1,1,full,16,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50|Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,6.100187400000323,8,6,3
+16,Bisection,2,1,full,16,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44|Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,7.034389499999634,10,6,3
+16,Bisection,3,1,full,16,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47|Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,7.132807500000126,8,6,3
+16,Bisection,3,2,tail,1,Figure 3(d).xlsx|pair_45,1.135578199999145,0,1,3
+16,Bisection,4,1,full,16,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41|Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,6.379275999999663,4,6,3
+16,Bisection,4,2,tail,1,Figure 3(d).xlsx|pair_49,1.0628068000005442,0,1,3
+16,C,0,1,full,16,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46|Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,25.43005859999994,10,19,3
+16,C,0,2,tail,1,Figure 3(d).xlsx|pair_50,2.452400299999681,0,2,3
+16,C,1,1,full,16,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50|Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,22.44997289999992,8,19,3
+16,C,2,1,full,16,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44|Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,23.36886820000018,10,19,3
+16,C,3,1,full,16,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47|Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,24.08647849999943,8,19,3
+16,C,3,2,tail,1,Figure 3(d).xlsx|pair_45,2.1893208000001323,0,2,3
+16,C,4,1,full,16,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41|Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,23.66844029999993,4,19,3
+16,C,4,2,tail,1,Figure 3(d).xlsx|pair_49,1.9962895999997272,0,2,3
+16,Exit,0,1,full,16,Figure 3(a).xlsx|pair_3|Figure 3(a).xlsx|pair_7|Figure 3(a).xlsx|pair_12|Figure 3(a).xlsx|pair_13|Figure 3(a).xlsx|pair_18|Figure 3(a).xlsx|pair_21|Figure 3(a).xlsx|pair_31|Figure 3(a).xlsx|pair_46|Figure 3(d).xlsx|pair_7|Figure 3(d).xlsx|pair_17|Figure 3(d).xlsx|pair_24|Figure 3(d).xlsx|pair_27|Figure 3(d).xlsx|pair_37|Figure 3(d).xlsx|pair_39|Figure 3(d).xlsx|pair_41|Figure 3(d).xlsx|pair_47,4.2910775000000285,10,3,3
+16,Exit,0,2,tail,1,Figure 3(d).xlsx|pair_50,1.2202020000004268,0,1,3
+16,Exit,1,1,full,16,Figure 3(a).xlsx|pair_4|Figure 3(a).xlsx|pair_16|Figure 3(a).xlsx|pair_27|Figure 3(a).xlsx|pair_30|Figure 3(a).xlsx|pair_35|Figure 3(a).xlsx|pair_43|Figure 3(a).xlsx|pair_49|Figure 3(a).xlsx|pair_50|Figure 3(d).xlsx|pair_1|Figure 3(d).xlsx|pair_2|Figure 3(d).xlsx|pair_6|Figure 3(d).xlsx|pair_13|Figure 3(d).xlsx|pair_21|Figure 3(d).xlsx|pair_23|Figure 3(d).xlsx|pair_43|Figure 3(d).xlsx|pair_46,3.7383741000003283,8,3,3
+16,Exit,2,1,full,16,Figure 3(a).xlsx|pair_2|Figure 3(a).xlsx|pair_14|Figure 3(a).xlsx|pair_15|Figure 3(a).xlsx|pair_23|Figure 3(a).xlsx|pair_26|Figure 3(a).xlsx|pair_28|Figure 3(a).xlsx|pair_42|Figure 3(a).xlsx|pair_44|Figure 3(d).xlsx|pair_8|Figure 3(d).xlsx|pair_9|Figure 3(d).xlsx|pair_14|Figure 3(d).xlsx|pair_18|Figure 3(d).xlsx|pair_28|Figure 3(d).xlsx|pair_29|Figure 3(d).xlsx|pair_30|Figure 3(d).xlsx|pair_36,3.8676306999996086,10,3,3
+16,Exit,3,1,full,16,Figure 3(a).xlsx|pair_9|Figure 3(a).xlsx|pair_11|Figure 3(a).xlsx|pair_19|Figure 3(a).xlsx|pair_20|Figure 3(a).xlsx|pair_34|Figure 3(a).xlsx|pair_38|Figure 3(a).xlsx|pair_40|Figure 3(a).xlsx|pair_47|Figure 3(a).xlsx|pair_48|Figure 3(d).xlsx|pair_4|Figure 3(d).xlsx|pair_10|Figure 3(d).xlsx|pair_12|Figure 3(d).xlsx|pair_15|Figure 3(d).xlsx|pair_19|Figure 3(d).xlsx|pair_32|Figure 3(d).xlsx|pair_40,3.816000400000121,8,3,3
+16,Exit,3,2,tail,1,Figure 3(d).xlsx|pair_45,1.264847100001134,0,1,3
+16,Exit,4,1,full,16,Figure 3(a).xlsx|pair_1|Figure 3(a).xlsx|pair_6|Figure 3(a).xlsx|pair_8|Figure 3(a).xlsx|pair_24|Figure 3(a).xlsx|pair_29|Figure 3(a).xlsx|pair_36|Figure 3(a).xlsx|pair_37|Figure 3(a).xlsx|pair_41|Figure 3(a).xlsx|pair_45|Figure 3(d).xlsx|pair_22|Figure 3(d).xlsx|pair_26|Figure 3(d).xlsx|pair_33|Figure 3(d).xlsx|pair_34|Figure 3(d).xlsx|pair_35|Figure 3(d).xlsx|pair_38|Figure 3(d).xlsx|pair_42,3.520772699999725,4,3,3
+16,Exit,4,2,tail,1,Figure 3(d).xlsx|pair_49,1.0863639999988663,0,1,3

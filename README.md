@@ -1,12 +1,12 @@
 # Exit-guided batch querying
 
-Code for the P70 electroforming benchmark in *Exit-guided batch querying for current forecasting in perovskite memristors*.
+Reproduction materials for *Faster current forecasting for perovskite memristors with exit-guided batch querying*.
 
 **Built with PriorLabs-TabPFN.**
 
 The algorithm evaluates 16 fixed anchors, identifies the first candidate plateau exit from the predicted currents, and pools the interior positions of the triggered intervals for one refinement round. It updates those positions with newly queried currents. A round can use multiple model calls when the batch limit is reached.
 
-## Recompute Table 2 and the P70 paired comparisons
+## Recompute the seven P70 strategies in Table 3
 
 Use Python 3.12. Download [dataset.zip from Zenodo 17799630, version 2](https://zenodo.org/records/17799630). Save it at the repository root. Alternatively, pass the folder containing the two original workbooks to `--dataset`.
 
@@ -54,7 +54,23 @@ Add `--fold fold0` for a one-fold check. A complete scoring run needs all five f
 - `forecast/prepare_data.py`, `forecast/run_cuda.py` and `forecast/recompute.py` implement the three reproduction steps.
 - `protocol.json` and `evidence/` contain the fixed experiment settings and the P70 reference outputs. `B`, `Exit`, `Start`, `Bisection`, `C`, `Uniform` and `Spread` identify the seven query paths.
 
-The reproduction scope is the primary P70 unified experiment. The other datasets and secondary comparisons are described in the manuscript and its accompanying material.
+## Figures 4 and 5, Table 4 and the reconstruction check
+
+After preparing the Zenodo data above, run these commands from the repository root.
+
+```sh
+python extensions/verify.py
+Rscript --vanilla extensions/Fig4/Source/draw_Fig4.R
+Rscript --vanilla extensions/Fig5/Source/draw_Fig5.R
+```
+
+The Python command needs the same NumPy and pandas installation as the main comparison. It reads the prepared measurements in `work/data`, checks the stored predictions and timing trials, and writes recomputed CSVs to `work/extensions`. The check includes the 28 measured exits detected by all three dense predictors in the first three rows of Table 4. The two R commands can be run independently on the supplied plot CSVs. Install grid, jsonlite, ragg and svglite and use an R build with Cairo support and Arial available. Each script writes PDF and 600 dpi PNG files to the corresponding figure folder.
+
+- `extensions/predictions.npz` contains current forecasts in μA and query masks ordered by sweep ID and sample 351–500. For the separate 150-label XGBoost benchmark, `xgb150.csv` supplies per-sweep scores and exit indices. The other CPU comparisons use 16 labels.
+- `batch_trials.csv` and `batch_calls.csv` describe the batch-limit experiment. The extended benchmarks use `extended_trials.csv` in seconds. The single-thread comparisons use `cpu_trials.csv` and `cpu_setup.csv` in milliseconds. Timings are summed fold medians, adding one fit and any recorded setup per fold for total time. Compare times only within a run.
+- `reconstruction.csv` compares the original curves with linear reconnection through all queried outputs in Section 3.2. The alternative reconstruction has no new timing measurements.
+
+The extensions reproduce results from archived outputs. The live CUDA path above covers the seven P70 strategies. The original filenames `table2.csv` and `s3c_paired.csv` are retained for compatibility with earlier manuscript versions. They describe the seven-strategy comparison now in Table 3 and its paired statistics.
 
 ## Sources
 

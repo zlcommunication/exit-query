@@ -1,0 +1,6 @@
+"size","first_predict_calls","second_predict_calls","actual_predict_calls","query_rows","extra_query_rows","triggered_records"
+1,83,40,123,1688,360,40
+2,43,27,70,1688,360,40
+4,23,18,41,1688,360,40
+8,13,10,23,1688,360,40
+16,13,5,18,1688,360,40
