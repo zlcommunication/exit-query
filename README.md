@@ -28,6 +28,21 @@ The first command after installation prepares the original five development fold
 
 The archived run has 83 held-out records across five folds. At 1127 μA, exit-guided batch querying averages 20.34 queries per record and matches 40 of 40 dense-predicted exit indices, including one dense false positive. Its measured-exit MAE is 11.205 samples on the 39 events detected by all seven query paths. The archived fit-plus-inference times are 41.21 s for exit-guided batch querying, 54.21 s for bisection and 127.63 s for dense querying. Recomputing these timings uses the recorded trials. Use the CUDA path below to obtain new timings.
 
+## Within-fold comparisons of plateau length (Section 3.2)
+
+After the Table 3 commands above, run the following from the repository root. This step uses the archived predictions and requires no GPU.
+
+```sh
+python -m forecast.within_fold
+```
+
+The script reads `work/summary/record_metrics.csv`. It pairs sweeps only within the same validation fold so both forecasts use the same fitted predictor. Of the 40 dense exits, 39 are measured events detected by all seven strategies. The dense false positive has no measured exit and is excluded. The five folds contribute 45, 28, 45, 28 and 3 pairs. Sweeps recur across pairs, so the comparisons are descriptive.
+
+- `work/summary/within_fold_pairs.csv` lists the 149 pairs. Each gap is the first sweep's remaining plateau length minus the second's in samples, ordered by record ID. Subtracting 351 from both exit indices leaves the gap unchanged.
+- `work/summary/within_fold_summary.csv` gives pooled within-fold counts and results for each fold. The reference is either dense predictions (`C`) or measurements (`Measured`). A matching order requires equal signs, including zero for a tie.
+
+Relative to dense querying, linear interpolation (`B`) changes 116 gaps by one to four samples. It preserves the strict order in 111 of those pairs, creates three ties and breaks two ties, with no reversals. Exit-guided refinement (`Exit`) preserves all 149 dense gaps. Against measurement, the number of matching orders or ties rises from 102 to 104 and the mean absolute gap error falls from 15.70 to 15.56 samples.
+
 ## Run the live CUDA benchmark
 
 The recorded run used Python 3.12.7, PyTorch 2.11.0+cu128 and TabPFN 2.0.9 on an NVIDIA GeForce RTX 5070 Ti Laptop GPU. Install a CUDA-enabled PyTorch build that matches your hardware. These commands use CUDA 12.8 and install the archived TabPFN source revision via Git.
